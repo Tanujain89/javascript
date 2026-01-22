@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>calculator</h2>
+</body>
+<script>
+//     let num1 = parseFloat(prompt("enter your first no."));
+// let num2 = parseFloat(prompt("enter your second no."));
+
+// let sum = num1 + num2;
+// let subtract = num1 - num2;
+// let multi = num1 * num2;
+// let divide = num1 / num2;
+
+// console.log(sum);
+// console.log(subtract);
+// console.log(multi);
+// console.log(divide);
+let num1 = parseFloat(prompt("enter first number"));
+let num2 = parseFloat(prompt("enter second number"));
+let operations = prompt("choose operations : +,-,/,%");
+if(operations=== '+'){
+    console.log(num1+num2);
+}
+else if(operations==='-'){
+    console.log(num1-num2);
+}
+else if(operations==='*'){
+    console.log(num1*num2);
+}
+else if(operations==='/'){
+    console.log(num1/num2);
+}
+else{
+    console.log("invalid operation");
+}
+</script>
+</html>
